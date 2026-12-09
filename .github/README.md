@@ -63,6 +63,9 @@ The different components
    * **must**, I repeat, **must** be from *this* term.
 
 
+
+
+
 \_\_\_
 
 ## Notes
@@ -87,3 +90,4 @@ The different components
      * so if it was about, say, finding a job and how you should act at work. Either 2 pictures, one for each, or 1 picture that is about the commonality (maybe how you should act at an interview, as that's finding a job and work) picture related to though
 
    * do be careful to not make it too busy, and be sparing with unrelated decorative images. Some are fine, but depending on use, they can cause the opposite effect as intended
+
