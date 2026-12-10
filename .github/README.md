@@ -4,6 +4,7 @@ All of Charlies Presentations
 
 # Presentation Reqriments
     for now, see photos in .github
+		will be eveuntually turned into it's own, second requirment documentation
 
 Here are all the reqriments, broken into 2 main sections (might subdivide more latter on)
 
