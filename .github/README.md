@@ -3,6 +3,11 @@
 All of Charlies Presentations
 
 # Presentation Reqriments
+for now, see photos in .github
+
+## Image Summary
+here's an image-based summary of the requirments
+
 
 Here are all the reqriments, broken into 2 main sections (might subdivide more latter on)
 
