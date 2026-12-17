@@ -1,1 +1,1 @@
-this is for the current presentation
+this is for the current presentation. The idea is said presentation can always have the same name. That way, I drag the most recent presentation in, and a shortcut elsewhere can open it
